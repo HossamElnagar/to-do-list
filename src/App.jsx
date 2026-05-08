@@ -1,4 +1,4 @@
-import { Routes, Route } from "react-router-dom";
+import {BrowserRouter, Routes, Route } from "react-router-dom";
 import Sidebar from "./components/Sidebar";
 import Home from "./pages/Home";
 import TodoList from "./pages/TodoList";
@@ -6,6 +6,7 @@ import AddTodo from "./pages/AddTodo";
 
 function App() {
   return (
+    <BrowserRouter>
     <div className="d-flex min-vh-100">
       <Sidebar />
       <main className="flex-grow-1 p-4 bg-light">
@@ -17,6 +18,7 @@ function App() {
         </Routes>
       </main>
     </div>
+    </BrowserRouter>
   );
 }
 export default App;
